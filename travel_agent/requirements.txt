@@ -1,0 +1,26 @@
+# ===== LangChain / LangGraph core =====
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langgraph>=0.2.40,<0.3.0
+langgraph-checkpoint>=2.0.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# ===== LLM Provider: DeepSeek (OpenAI-compatible API) =====
+# Uses langchain-openai's ChatOpenAI pointed at DeepSeek's compatible endpoint
+langchain-openai>=0.2.0,<0.4.0
+
+# ===== HTTP tool calls =====
+requests>=2.31.0
+httpx>=0.27.0
+
+# ===== Web UI =====
+streamlit>=1.38.0
+
+# ===== Config / data =====
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+pydantic-settings>=2.4.0
+
+# ===== Optional: geo/math =====
+# Used for haversine distance calculation (can also be hand-written to avoid the dep)
+geopy>=2.4.1
